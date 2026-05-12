@@ -18,7 +18,7 @@ if pagina == "Home":
     st.write('Sistema usando o Streamlit')
     
     #input
-    nome=st.text_input("Digite seu nome:")
+    nome=st.text_input("Digite seu nome:") 
 
     #selectbox
     curso=st.selectbox(
